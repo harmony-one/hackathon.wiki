@@ -1,6 +1,4 @@
-We describe our “wish list” of applications we’d love to see developers at the hackathon build.
-
-These ideas are meant to give some general guidance on projects that the Harmony ecosystem currently needs but is by no means comprehensive.
+We describe our prize categories for the hackathon. The links are examples and reference.
 
 ## Theme 1: Cross Chains with Trustless Bridges
 
