@@ -6,15 +6,20 @@ Within the first theme, we have the following tracks:
 
 ### Liquidity – aggregation, arbitrage, fixed-income: 
 
+As the world moves towards multi-chain with bridges between the major blockchains, we'll need projects to aggregate liquidity 
+
 Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
 
-Examples & References: [fixed-rate income], [sushi's kashi: lending], [limit order], [cross-exchange]
+Examples & References: [fixed-rate income](https://twitter.com/stse/status/1378169647837552642), [sushi's kashi: lending](https://blog.harmony.one/sushi-and-harmony-announce-full-stack-partnership-with-4m-in-incentives/), [limit order](https://medium.com/dragonfly-research/unbundling-uniswap-the-future-of-on-chain-market-making-1c7d6948d570), [cross-exchange](https://hummingbot.io/blog/2020-09-what-is-cross-exchange-market-making)
+
+
 
 ### Middlewares – index, analytics, names:
 		
-Strategy: How to Aggregate Cross Chain Liquidity?
+Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
 
 Examples & References: crazy.one names, graph query, dune analytics, multisig safe
+
 	
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
