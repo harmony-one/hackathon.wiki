@@ -27,11 +27,13 @@ Examples & References: crazy.one names, graph query, dune analytics, multisig sa
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
 Strategy: The Way of Harmony DAOs
+
 Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains 
 
 ### Platform – network, EVM (Ethereum Virtual Machine), bridges:
 		
 Strategy: Harmony as Interoperable Layer-2 for Ethereum
+
 Examples & References: 1s finality, 1btc, bridge vs layer2, tx delegation
 
 ## Theme 2: Social Wallet with Keyless Security
@@ -48,27 +50,11 @@ Examples & References: 1s finality, 1btc, bridge vs layer2, tx delegation
 
 ### Gateways – fiat onramp, privacy, wallets
 
-Strategy: 
-
-Examples: 
-
 ### Onboarding – api, portals, kyc
-
-Strategy: 
-
-Examples: 
 
 ### Regional – stablecoins, foreign exchange, distributor
 
-Strategy:  
-
-Examples: 
-
 ### Applications – corporate finance, loyalty points, social impacts
-
-Strategy:  
-
-Examples: 
 
 ###  Platform & Regional Partners:
 
