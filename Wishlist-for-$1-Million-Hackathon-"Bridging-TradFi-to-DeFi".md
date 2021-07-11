@@ -14,6 +14,7 @@ Examples & References: [fixed-rate income](https://twitter.com/stse/status/13781
 
 ![In this flow an order of 32MM of eUSDT tokens is placed, but the ONE ⇔ eUSDT Pool can only provide 5MM, therefore the ONE ⇔ bUSDT, ONE ⇔ pUSDT and ONE ⇔ xUSDT swaps 15MM, 7MM and 5MM of USDT-backed tokens for eUSDT respectively, and these are used to fulfill the 32MM eUSDT order.](https://i.ibb.co/DDt3VfF/cross-chain-api.png)
 
+
 ### Middlewares – index, analytics, names:
 		
 Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
