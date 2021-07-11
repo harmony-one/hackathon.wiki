@@ -1,4 +1,4 @@
-We describe our prize categories for the hackathon. The links are examples and reference.
+We describe our prize categories for the hackathon. Projects should build within the following categories in order to qualify for prizes and we will strongly prioritize projects that launch on Harmony mainnet by the end of the hackathon. The links here are examples and reference.
 
 ## Theme 1: Cross Chains with Trustless Bridges
 
@@ -16,6 +16,8 @@ Examples & References: [fixed-rate income](https://twitter.com/stse/status/13781
 
 
 ### Middlewares – index, analytics, names:
+
+We will need all the tools for a thriving 
 		
 Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
 
@@ -24,13 +26,13 @@ Examples & References: crazy.one names, graph query, dune analytics, multisig sa
 	
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
-Strategy: The Way of Harmony DAOs
+Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-harmony-daos-68003bfeaace)
 
-Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains 
+Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains, dazuck's community vs tokens, governance vs proxy 
 
 ### Platform – network, EVM (Ethereum Virtual Machine), bridges:
 		
-Strategy: Harmony as Interoperable Layer-2 for Ethereum
+Strategy: [Harmony as Interoperable Layer-2 for Ethereum](http://harmony.one/layer2s)
 
 Examples & References: 1s finality, 1btc, bridge vs layer2, tx delegation
 
