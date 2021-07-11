@@ -59,7 +59,7 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 
 ### Applications – corporate finance, loyalty points, social impacts
 
-###  Platform & Regional Partners:
+##  Platform & Regional Partners:
 
 Gitcoin
 
@@ -69,7 +69,7 @@ Devpost
 
 IBC Media
 
-### Product & Protocol Partners:
+## Product & Protocol Partners:
 
 Sushi
 
