@@ -28,37 +28,54 @@ Examples & References: 1s finality, 1btc, bridge vs layer2, tx delegation
 
 ## Theme 2: Social Wallet with Keyless Security
 
+### Frontend – mobile clients, user experience		
 
+### Web3 integrations – identity, deposit savings		
+
+### Web2 integrations – onramp, notification	
+	
+### Security – authentication, verification, cryptography
 
 ## Theme 3: Cross Border with Fintech Integrations
 
 ### Gateways – fiat onramp, privacy, wallets
 
-Reference: 
+Strategy: 
+
 Examples: 
 
 ### Onboarding – api, portals, kyc
 
-Reference: 
+Strategy: 
+
 Examples: 
 
 ### Regional – stablecoins, foreign exchange, distributor
 
-Reference: 
+Strategy:  
+
 Examples: 
 
 ### Applications – corporate finance, loyalty points, social impacts
 
-Reference: 
+Strategy:  
+
 Examples: 
 
 ###  Platform & Regional Partners:
+
 Gitcoin
+
 Dorahacks
+
 Devpost
+
 IBC Media
 
 ### Product & Protocol Partners:
+
 Sushi
+
 Terra
+
 Chainlink
