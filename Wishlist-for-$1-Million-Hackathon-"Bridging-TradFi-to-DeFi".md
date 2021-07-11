@@ -1,12 +1,14 @@
 We describe our “wish list” of applications we’d love to see developers at the hackathon build.
 
+These ideas are meant to give some general guidance on projects that the Harmony ecosystem currently needs but is by no means comprehensive.
+
 ## Theme 1: Cross Chains with Trustless Bridges
 
 Within the first theme, we have the following tracks:
 
 ### Liquidity – aggregation, arbitrage, fixed-income: 
 
-As the world moves towards multi-chain with bridges between the major blockchains, we'll need projects to aggregate liquidity across multiple chains. Projects can build tools for capturing arbitrage opportunities between liquidity pools on multiple chains. 
+As the world moves towards multi-chain with bridges between the major blockchains, we'll need projects to aggregate liquidity across multiple chains. Projects can build tools for capturing arbitrage opportunities between liquidity pools on multiple chains. Developers may also build lending products that allow collateral of assets on one chain and lending of assets on another chain. 
 
 Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
 
