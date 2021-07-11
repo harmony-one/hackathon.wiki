@@ -6,7 +6,7 @@ Within the first theme, we have the following tracks:
 
 ### Liquidity – aggregation, arbitrage, fixed-income: 
 
-As the world moves towards multi-chain with bridges between the major blockchains, we'll need projects to aggregate liquidity across multiple chains. There will be arbitrage opportunities and projects can build tools for 
+As the world moves towards multi-chain with bridges between the major blockchains, we'll need projects to aggregate liquidity across multiple chains. Projects can build tools for capturing arbitrage opportunities between liquidity pools on multiple chains. 
 
 Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
 
