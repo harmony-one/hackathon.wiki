@@ -12,7 +12,7 @@ Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blo
 
 Examples & References: [fixed-rate income](https://twitter.com/stse/status/1378169647837552642), [sushi's kashi: lending](https://blog.harmony.one/sushi-and-harmony-announce-full-stack-partnership-with-4m-in-incentives/), [limit order](https://medium.com/dragonfly-research/unbundling-uniswap-the-future-of-on-chain-market-making-1c7d6948d570), [cross-exchange](https://hummingbot.io/blog/2020-09-what-is-cross-exchange-market-making)
 
-![In this flow an order of 32MM of eUSDT tokens is placed, but the ONE ⇔ eUSDT Pool can only provide 5MM, therefore the ONE ⇔ bUSDT, ONE ⇔ pUSDT and ONE ⇔ xUSDT swaps 15MM, 7MM and 5MM of USDT-backed tokens for eUSDT respectively, and these are used to fulfill the 32MM eUSDT order.](https://i.ibb.co/DDt3VfF/cross-chain-api.png)
+![crosschain-aggregator](https://miro.medium.com/max/1400/0*EzgfD4hqq9ptJ9-2)
 
 
 ### Middlewares – index, analytics, names:
@@ -30,7 +30,7 @@ Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-ha
 
 Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains, dazuck's community vs tokens, governance vs proxy 
 
-![Timeless](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
+![timeless-nft](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
 
 ### Platform – network, EVM (Ethereum Virtual Machine), bridges:
 		
