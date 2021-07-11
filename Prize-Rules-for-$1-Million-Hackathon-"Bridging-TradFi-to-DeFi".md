@@ -21,14 +21,13 @@ We will need all the tools for a thriving
 		
 Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
 
-Examples & References: crazy.one names, graph query, dune analytics, multisig safe
-
+Examples & References: [crazy.one names](https://medium.com/harmony-one/harmony-community-launches-crazy-one-the-first-subdomain-nft-7db95bc53326), [graph query](https://twitter.com/harmonyprotocol/status/1378123260299149314?lang=en), [dune analytics](https://talk.harmony.one/t/how-to-use-harmony-analytics-dashboard/911), [multisig safe](https://medium.com/harmony-one/gnosis-safe-multisig-now-available-on-harmony-56f83b7222c5)
 	
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
 Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-harmony-daos-68003bfeaace)
 
-Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains, dazuck's community vs tokens, governance vs proxy 
+Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802)
 
 ![timeless-nft](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
 
@@ -36,7 +35,9 @@ Examples & References: nft marketplace, timeless: moment nft & curator dao, 1wor
 		
 Strategy: [Harmony as Interoperable Layer-2 for Ethereum](http://harmony.one/layer2s)
 
-Examples & References: 1s finality, 1btc, bridge vs layer2, tx delegation
+Examples & References: [1s finality](https://github.com/harmony-one/harmony/issues/3722), [1btc](https://harmony.one/1btc), [bridge vs layer2](https://twitter.com/stse/status/1394455663284133888), [tx delegation](https://blog.mycrypto.com/eip-3074/)
+
+![bridges](https://miro.medium.com/max/1400/1*Awbu_DH4jOJx61XPYrZt6Q.png)
 
 ## Theme 2: Social Wallet with Keyless Security
 
