@@ -30,6 +30,8 @@ Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-ha
 
 Examples & References: nft marketplace, timeless: moment nft & curator dao, 1world: geo spatial nft, crypto domains, dazuck's community vs tokens, governance vs proxy 
 
+![Timeless](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
+
 ### Platform – network, EVM (Ethereum Virtual Machine), bridges:
 		
 Strategy: [Harmony as Interoperable Layer-2 for Ethereum](http://harmony.one/layer2s)
