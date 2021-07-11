@@ -39,6 +39,8 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 
 ![bridges](https://miro.medium.com/max/1400/1*Awbu_DH4jOJx61XPYrZt6Q.png)
 
+-
+
 ## Theme 2: Social Wallet with Keyless Security (up to $280,000 in total prizes)
 
 ### Frontend – mobile clients, user experience		
@@ -48,6 +50,8 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 ### Web2 integrations – onramp, notification	
 	
 ### Security – authentication, verification, cryptography
+
+-
 
 ## Theme 3: Cross Border with Fintech Integrations (up to $280,000 in total prizes)
 
@@ -59,6 +63,8 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 
 ### Applications – corporate finance, loyalty points, social impacts
 
+-
+
 ##  Platform & Regional Partners:
 
 Gitcoin
@@ -68,6 +74,8 @@ Dorahacks
 Devpost
 
 IBC Media
+
+-
 
 ## Product & Protocol Partners:
 
