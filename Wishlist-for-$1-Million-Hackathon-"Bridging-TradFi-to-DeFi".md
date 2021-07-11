@@ -1,5 +1,3 @@
-$1M Hackathon
-
 We describe our “wish list” of applications we’d love to see developers at the hackathon build.
 
 Theme 1: Cross Chains with Trustless Bridges
@@ -8,9 +6,8 @@ Within the first theme, we have the following tracks:
 
 Liquidity – aggregation, arbitrage, fixed-income: 
 
+Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools] (https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
 
-
-Strategy: Harmony’s Vision on Cross-Chain & Cross-Exchange Pools
 Examples & References: fixed-rate income, sushi's kashi: lending, limit order, cross-exchange
 
 Middlewares – index, analytics, names:
