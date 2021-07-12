@@ -67,7 +67,7 @@ Examples: [crypto domains](https://twitter.com/BanklessHQ/status/135957160450258
 
 Strategy: [Crypto for E-Commerce](https://twitter.com/CommerceCB/status/1243556724780351488?s=20)
 
-Examples: [bank accounts](https://twitter.com/darian_parrish/status/1406265139867774982?s=20), [e-commerce](https://github.com/harmony-one/bounties/issues/55), [bitpay & shopify](https://bitpay.com/integrations/shopify)
+Examples: [bank accounts](https://twitter.com/darian_parrish/status/1406265139867774982?s=20), [e-commerce](https://github.com/harmony-one/bounties/issues/55), [bitpay & shopify](https://bitpay.com/integrations/shopify), [n26](https://twitter.com/Chloethedev/status/1414554278010802176?s=20)
 
 ![crypto-commerce](https://bitpay.com/images/integrations/details/shopifystep1.25a81345.png)
 	
