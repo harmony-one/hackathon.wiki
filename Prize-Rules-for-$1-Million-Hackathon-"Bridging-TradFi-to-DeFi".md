@@ -17,7 +17,7 @@ Examples & References: [fixed-rate income](https://twitter.com/stse/status/13781
 
 ### Middlewares – index, analytics, names:
 
-We will need all the tools for a thriving 
+Middleware like indexers that can provide developers quick access to the blockchain data, analytics dashboard for applications and multi-signature and on-chain identity are needed to unlock decentralized applications with greater utility.
 		
 Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
 
@@ -25,7 +25,9 @@ Examples & References: [crazy.one names](https://medium.com/harmony-one/harmony-
 ![dune](https://pbs.twimg.com/media/E6B562IXIAMaQG1?format=jpg&name=4096x4096)
 	
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
-		
+
+In this category, we are looking for developers to build applications that bring the most utility to Harmony mainnet in the form of transactions, users, total value locked.
+
 Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-harmony-daos-68003bfeaace)
 
 Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802)
@@ -33,6 +35,8 @@ Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: mo
 ![timeless-nft](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
 
 ### Platform – network, EVM (Ethereum Virtual Machine), bridges:
+
+We are looking for developers to build bridges between Harmony and other [major blockchains](harmony.one/dev). Also for improving our core protocol including peer-to-peer networking for faster transaction finality. 
 		
 Strategy: [Harmony as Interoperable Layer-2 for Ethereum](http://harmony.one/layer2s)
 
