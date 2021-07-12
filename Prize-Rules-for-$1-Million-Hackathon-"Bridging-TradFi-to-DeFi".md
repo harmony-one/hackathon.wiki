@@ -76,27 +76,27 @@ Examples: [security goals](https://docs.harmony.one/home/network/wallets/1wallet
 
 ### Gateways – fiat onramp, privacy, wallets
 
-Strategy: 
+Strategy: [Harmony + BUSD – payment solutions for cross-border finance #crossfi](https://www.youtube.com/watch?v=0Ztq0nyD6Wk)
 
-Examples: [](), []()	
+Examples: [fiat](https://blog.harmony.one/sushi-and-harmony-announce-full-stack-partnership-with-4m-in-incentives/), [market analysis](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/), [vertical saas](https://a16z.com/2020/08/04/fintech-scales-vertical-saas/)
 
 ### Onboarding – api, portals, kyc
 
-Strategy: 
+Strategy: [Bank Test Blockchain for Settlement](https://twitter.com/decryptmedia/status/1394425244845285381?s=20)
 
-Examples:	
+Examples: [stripe for saving](https://medium.com/terra-money/introducing-anchor-25d782cbb509), [payments](https://twitter.com/samkazemian/status/1413201246299713543?s=20)
 
 ### Regional – stablecoins, foreign exchange, distributor
 
-Strategy: 
+Strategy: [ONE Dollar: Harmony’s Cross-Chain Stablecoin](https://harmony.one/1usd)
 
-Examples:	
+Examples: [terra's ust](), [liqudity's lusd](), [yearn's forex]()
 
 ### Applications – corporate finance, loyalty points, social impacts
 
-Strategy: 
+Strategy: [Decentralized Basic Income: Creating Wealth with On-chain Staking and Fixed-Rate Protocols](https://docs.google.com/document/d/12JqVCNmWVrXvexPija8Cg9Ee-POAJuJnY1-Ycq3jVxw/edit?pli=1)
 
-Examples:	
+Examples: [payroll](https://techcrunch.com/2021/04/21/remote-hiring-startup-deel-raises-156m-at-a-1-25b-valuation-after-20x-growth-in-2020/), [frax's consumer index](https://twitter.com/stse/status/1400911323664289794), [create wealth](https://twitter.com/1wallet_/status/1413642579590008834)
 
 ##  Platform & Regional Partners:
 
@@ -111,22 +111,22 @@ Examples:
 
 ### Sushi ($100,000 Prize)
 
--Challenge 1:
+- Challenge 1:
 
--Challenge 2:
+- Challenge 2:
 
--Challenge 3:
+- Challenge 3:
 
--Challenge 4:
+- Challenge 4:
 
 ### Terra
 
--Challenge 1:
+- Challenge 1:
 
--Challenge 2:
+- Challenge 2:
 
 ### Chainlink
 
--Challenge 1:
+- Challenge 1:
 
--Challenge 2:
+- Challenge 2:
