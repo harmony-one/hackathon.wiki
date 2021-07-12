@@ -67,7 +67,7 @@ Examples: [crypto domains](https://twitter.com/BanklessHQ/status/135957160450258
 
 Strategy: [Crypto for E-Commerce](https://twitter.com/CommerceCB/status/1243556724780351488?s=20)
 
-Examples: [bank accounts](https://twitter.com/darian_parrish/status/1406265139867774982?s=20), [e-commerce](https://github.com/harmony-one/bounties/issues/55)
+Examples: [bank accounts](https://twitter.com/darian_parrish/status/1406265139867774982?s=20), [e-commerce](https://github.com/harmony-one/bounties/issues/55), [bitpay & shopify](https://bitpay.com/integrations/shopify)
 
 ![crypto-commerce](https://bitpay.com/images/integrations/details/shopifystep1.25a81345.png)
 	
@@ -88,17 +88,21 @@ Strategy: [Harmony + BUSD – payment solutions for cross-border finance #crossf
 
 Examples: [fiat](https://blog.harmony.one/sushi-and-harmony-announce-full-stack-partnership-with-4m-in-incentives/), [market analysis](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/), [vertical saas](https://a16z.com/2020/08/04/fintech-scales-vertical-saas/)
 
+![fintech](https://i1.wp.com/a16z.com/wp-content/uploads/2020/01/plaidearninblend.png?resize=1024%2C575&ssl=1)
+
 ### Onboarding – api, portals, kyc
 
 Strategy: [Banks Test Blockchain for Settlement](https://twitter.com/decryptmedia/status/1394425244845285381?s=20)
 
-Examples: [stripe for saving](https://medium.com/terra-money/introducing-anchor-25d782cbb509), [payments](https://twitter.com/samkazemian/status/1413201246299713543?s=20)
+Examples: [stripe for saving](https://medium.com/terra-money/introducing-anchor-25d782cbb509), [payments](https://twitter.com/samkazemian/status/1413201246299713543?s=20), [wyre cookbooks](https://docs.sendwyre.com/docs/building-a-venmo-style-application)
+
+![wyre](https://files.readme.io/a4cab55-dashboard.png)
 
 ### Regional – stablecoins, foreign exchange, distributor
 
 Strategy: [ONE Dollar: Harmony’s Cross-Chain Stablecoin](https://harmony.one/1usd)
 
-Examples: [terra's ust](), [liqudity's lusd](), [yearn's forex]()
+Examples: [terra's ust](https://twitter.com/terra_money/status/1412856155353792517?s=20), [liqudity's lusd](https://twitter.com/stse/status/1403811025154043907), [yearn's forex](https://andrecronje.medium.com/introducing-fixed-forex-usd-eur-zar-ypy-cny-etc-e668b931a884)
 
 ### Applications – corporate finance, loyalty points, social impacts
 
