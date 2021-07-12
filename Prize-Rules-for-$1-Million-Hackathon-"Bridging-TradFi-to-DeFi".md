@@ -96,19 +96,23 @@ Strategy: [Banks Test Blockchain for Settlement](https://twitter.com/decryptmedi
 
 Examples: [stripe for saving](https://medium.com/terra-money/introducing-anchor-25d782cbb509), [payments](https://twitter.com/samkazemian/status/1413201246299713543?s=20), [wyre cookbooks](https://docs.sendwyre.com/docs/building-a-venmo-style-application)
 
-![wyre](https://files.readme.io/a4cab55-dashboard.png)
+![wyre](https://www.sendwyre.com/legacy-docs/images/masspayouts.png)
 
 ### Regional – stablecoins, foreign exchange, distributor
 
 Strategy: [ONE Dollar: Harmony’s Cross-Chain Stablecoin](https://harmony.one/1usd)
 
-Examples: [terra's ust](https://twitter.com/terra_money/status/1412856155353792517?s=20), [liqudity's lusd](https://twitter.com/stse/status/1403811025154043907), [yearn's forex](https://andrecronje.medium.com/introducing-fixed-forex-usd-eur-zar-ypy-cny-etc-e668b931a884)
+Examples: [terra's ust](https://twitter.com/terra_money/status/1412856155353792517?s=20), [liqudity's lusd](https://twitter.com/stse/status/1403811025154043907), [yearn's forex](https://andrecronje.medium.com/introducing-fixed-forex-usd-eur-zar-ypy-cny-etc-e668b931a884), [dfx finance](https://medium.com/dfxfinance/dfx-v1-launch-f005017f3b9b)
+
+![dfx](https://gblobscdn.gitbook.com/assets%2F-MTAZjFIU5DYOvjU2wQl%2F-Mbv_cnXxjs-kmSUc7xg%2F-MbveDD0dLSfvNlzrn9f%2FScreen%20Shot%202021-06-11%20at%2011.08.40%20AM.png?alt=media&token=5dc775f1-037c-4368-9185-5708984ecb94)
 
 ### Applications – corporate finance, loyalty points, social impacts
 
 Strategy: [Decentralized Basic Income: Creating Wealth with On-chain Staking and Fixed-Rate Protocols](https://docs.google.com/document/d/12JqVCNmWVrXvexPija8Cg9Ee-POAJuJnY1-Ycq3jVxw/edit?pli=1)
 
 Examples: [payroll](https://techcrunch.com/2021/04/21/remote-hiring-startup-deel-raises-156m-at-a-1-25b-valuation-after-20x-growth-in-2020/), [frax's consumer index](https://twitter.com/stse/status/1400911323664289794), [create wealth](https://twitter.com/1wallet_/status/1413642579590008834)
+
+![anchor](https://gblobscdn.gitbook.com/assets%2F-MT-6Wb5pEQsulIrcwGJ%2F-MVtcLrPd3AmPPIQTqwX%2F-MVtdZKZ39mjRthgLLEc%2FScreen%20Shot%202021-03-16%20at%203.08.15%20PM.png?alt=media&token=e4eac638-d724-4b52-b82c-fe96ff4e4659)
 
 ##  Platform & Regional Partners:
 
