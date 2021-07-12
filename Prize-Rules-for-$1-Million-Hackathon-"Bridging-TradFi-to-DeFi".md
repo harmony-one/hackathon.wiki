@@ -82,7 +82,7 @@ Examples: [fiat](https://blog.harmony.one/sushi-and-harmony-announce-full-stack-
 
 ### Onboarding – api, portals, kyc
 
-Strategy: [Bank Test Blockchain for Settlement](https://twitter.com/decryptmedia/status/1394425244845285381?s=20)
+Strategy: [Banks Test Blockchain for Settlement](https://twitter.com/decryptmedia/status/1394425244845285381?s=20)
 
 Examples: [stripe for saving](https://medium.com/terra-money/introducing-anchor-25d782cbb509), [payments](https://twitter.com/samkazemian/status/1413201246299713543?s=20)
 
