@@ -51,7 +51,7 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 
 Strategy: [Keyless Cryptocurrency Wallets Using OTP (One-Time-Password) Authenticator](https://twitter.com/dionyziz/status/1400005462028914690?s=20)
 
-Examples: [argent vault](https://twitter.com/argentHQ/status/1391327369168891905?s=20), [liquidity pooling](https://twitter.com/argentHQ/status/1391327369168891905?s=20)
+Examples: [argent vault](https://twitter.com/argentHQ/status/1391327369168891905?s=20), [liquidity pooling](https://twitter.com/argentHQ/status/1391327369168891905?s=20), [best for normal people](https://twitter.com/ljin18/status/1395393354880458760?s=20)
 
 ![argent](https://pbs.twimg.com/media/E3wUChQWUAEYpCC?format=jpg&name=4096x4096)
 
