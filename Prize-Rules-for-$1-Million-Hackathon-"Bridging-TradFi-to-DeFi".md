@@ -43,7 +43,11 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 
 ## Theme 2: Social Wallet with Keyless Security (up to $280,000 in total prizes)
 
-### Frontend – mobile clients, user experience		
+### Frontend – mobile clients, user experience
+
+Strategy: [Keyless Cryptocurrency Wallets Using OTP (One-Time-Password) Authenticator](https://twitter.com/dionyziz/status/1400005462028914690?s=20)
+
+Examples: 	
 
 ### Web3 integrations – identity, deposit savings		
 
