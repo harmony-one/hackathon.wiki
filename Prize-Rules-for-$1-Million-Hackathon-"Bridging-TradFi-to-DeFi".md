@@ -53,23 +53,31 @@ Strategy: [Keyless Cryptocurrency Wallets Using OTP (One-Time-Password) Authenti
 
 Examples: [argent vault](https://twitter.com/argentHQ/status/1391327369168891905?s=20), [liquidity pooling](https://twitter.com/argentHQ/status/1391327369168891905?s=20)
 
+![argent](https://pbs.twimg.com/media/E3wUChQWUAEYpCC?format=jpg&name=4096x4096)
+
 ### Web3 integrations – identity, deposit savings
 
 Strategy: [Integration with Relayers for Decentralize Exchanges](https://defiprime.com/0x-protocol)
 
 Examples: [crypto domains](https://twitter.com/BanklessHQ/status/1359571604502585347?s=20), [swaps](https://medium.com/metamask/introducing-metamask-swaps-84318c643785), [fixed income](https://neptunefinance.medium.com/introducing-neptune-finance-f717f5099a05), [radical economy](https://twitter.com/1wallet_/status/1413642579590008834?s=20)
 
+![metamask-swap](https://miro.medium.com/max/2400/1*uy-1VbHPw8vJd62lIqgGvA.jpeg)
+
 ### Web2 integrations – onramp, notification	
 
 Strategy: [Crypto for E-Commerce](https://twitter.com/CommerceCB/status/1243556724780351488?s=20)
 
 Examples: [bank accounts](https://twitter.com/darian_parrish/status/1406265139867774982?s=20), [e-commerce](https://github.com/harmony-one/bounties/issues/55)
+
+![crypto-commerce](https://bitpay.com/images/integrations/details/shopifystep1.25a81345.png)
 	
 ### Security – authentication, verification, cryptography
 
 Strategy: [A Comprehensive Framework for Wallet Authentication and Security](https://twitter.com/stse/status/1400893772129476610)
 
 Examples: [security goals](https://docs.harmony.one/home/network/wallets/1wallet#security-goals), [account abstraction](https://twitter.com/0xRajeev/status/1400306044786462721?s=20), [social recovery](https://twitter.com/udiWertheimer/status/1348532541326839808?s=20), [formal verification](https://twitter.com/stse/status/1411828221331443712?s=20)
+
+![social recovery](https://vitalik.ca/images/social-recovery-files/diag2.png)
 
 
 ## Theme 3: Cross Border with Fintech Integrations (up to $280,000 in total prizes)
