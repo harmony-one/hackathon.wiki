@@ -22,6 +22,7 @@ We will need all the tools for a thriving
 Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-one/how-to-aggregate-cross-chain-liquidity-e2ef97ba2bf6)
 
 Examples & References: [crazy.one names](https://medium.com/harmony-one/harmony-community-launches-crazy-one-the-first-subdomain-nft-7db95bc53326), [graph query](https://twitter.com/harmonyprotocol/status/1378123260299149314?lang=en), [dune analytics](https://talk.harmony.one/t/how-to-use-harmony-analytics-dashboard/911), [multisig safe](https://medium.com/harmony-one/gnosis-safe-multisig-now-available-on-harmony-56f83b7222c5)
+![dune](https://pbs.twimg.com/media/E6B562IXIAMaQG1?format=jpg&name=4096x4096)
 	
 ### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
