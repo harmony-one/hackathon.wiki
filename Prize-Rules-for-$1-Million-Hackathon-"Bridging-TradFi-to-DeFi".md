@@ -30,7 +30,7 @@ In this category, we are looking for developers to build applications that bring
 
 Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-harmony-daos-68003bfeaace)
 
-Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802), [vrf games] (https://docs.harmony.one/home/developers/harmony-vrf)
+Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802), [vrf games](https://docs.harmony.one/home/developers/harmony-vrf)
 
 ![timeless-nft](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
 
