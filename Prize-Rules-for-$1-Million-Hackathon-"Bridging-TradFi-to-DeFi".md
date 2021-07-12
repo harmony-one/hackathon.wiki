@@ -24,13 +24,13 @@ Strategy: [How to Aggregate Cross Chain Liquidity?](https://medium.com/harmony-o
 Examples & References: [crazy.one names](https://medium.com/harmony-one/harmony-community-launches-crazy-one-the-first-subdomain-nft-7db95bc53326), [graph query](https://twitter.com/harmonyprotocol/status/1378123260299149314?lang=en), [dune analytics](https://talk.harmony.one/t/how-to-use-harmony-analytics-dashboard/911), [multisig safe](https://medium.com/harmony-one/gnosis-safe-multisig-now-available-on-harmony-56f83b7222c5)
 ![dune](https://pbs.twimg.com/media/E6B562IXIAMaQG1?format=jpg&name=4096x4096)
 	
-### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
+### Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations, games based on VRF randomness:
 
 In this category, we are looking for developers to build applications that bring the most utility to Harmony mainnet in the form of transactions, users, total value locked.
 
 Strategy: [The Way of Harmony DAOs](https://medium.com/harmony-one/the-way-of-harmony-daos-68003bfeaace)
 
-Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802)
+Examples & References: [nft marketplace](http://davinci.gallery/), [timeless: moment nft & curator dao](https://medium.com/timeless-economy/timeless-partners-with-harmony-to-launch-nft-moments-ec7b404cc893), [1world: geo spatial nft](https://github.com/harmony-one/bounties/issues/48), [crypto domains](https://docs.google.com/document/d/16SNMAWQcW3LiluVOrlozer2h-odGWXJ0XXtPOwag1lw/edit), [dazuck's community vs tokens](https://twitter.com/dazuck/status/1380160252621041665?s=12), [governance vs proxy](https://twitter.com/stse/status/1410044806009548802), [vrf games] https://docs.harmony.one/home/developers/harmony-vrf
 
 ![timeless-nft](https://miro.medium.com/max/7200/1*WfrWopa61YBKShQmoxurjQ.jpeg)
 
