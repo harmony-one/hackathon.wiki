@@ -1,6 +1,16 @@
 We describe our prize categories for the hackathon. Projects should build within the following categories in order to qualify for prizes and we will strongly prioritize projects that launch on Harmony mainnet by the end of the hackathon. The links here are examples and reference.
 
-## Theme 1: Cross Chains with Trustless Bridges (up to $280,000 in total prizes)
+Our themes are:
+
+- Cross Chains with Trustless Bridges
+
+- Social Wallet with Keyless Security
+
+- Cross Border with Fintech Integrations
+
+Each theme will have $280,000 in total prizes with 4 sub-categories.
+
+## Theme 1: Cross Chains with Trustless Bridges
 
 Within the first theme, we have the following tracks:
 
@@ -45,7 +55,7 @@ Examples & References: [1s finality](https://github.com/harmony-one/harmony/issu
 ![bridges](https://miro.medium.com/max/1400/1*Awbu_DH4jOJx61XPYrZt6Q.png)
 
 
-## Theme 2: Social Wallet with Keyless Security (up to $280,000 in total prizes)
+## Theme 2: Social Wallet with Keyless Security
 
 ### Frontend – mobile clients, user experience
 
@@ -80,8 +90,7 @@ Examples: [security goals](https://docs.harmony.one/home/network/wallets/1wallet
 ![social recovery](https://vitalik.ca/images/social-recovery-files/diag2.png)
 
 
-## Theme 3: Cross Border with Fintech Integrations (up to $280,000 in total prizes)
-
+## Theme 3: Cross Border with Fintech Integrations 
 ### Gateways – fiat onramp, privacy, wallets
 
 Strategy: [Harmony + BUSD – payment solutions for cross-border finance #crossfi](https://www.youtube.com/watch?v=0Ztq0nyD6Wk)
