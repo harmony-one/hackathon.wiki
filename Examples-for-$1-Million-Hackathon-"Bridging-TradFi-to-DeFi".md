@@ -1,4 +1,4 @@
-We describe our prize categories for the hackathon. Projects should build within the following categories in order to qualify for prizes and we will strongly prioritize projects that launch on Harmony mainnet by the end of the hackathon. The links here are examples and reference.
+Projects should build within the following categories in order to qualify for prizes and we will strongly prioritize projects that launch on Harmony mainnet by the end of the hackathon. The links here are examples and reference.
 
 Our themes are:
 
@@ -7,8 +7,6 @@ Our themes are:
 - Social Wallet with Keyless Security
 
 - Cross Border with Fintech Integrations
-
-Each theme will have $280,000 in total prizes with 4 sub-categories.
 
 ## Theme 1: Cross Chains with Trustless Bridges
 
@@ -128,30 +126,3 @@ Examples: [payroll](https://techcrunch.com/2021/04/21/remote-hiring-startup-deel
 ### Gitcoin
 
 ### Dorahacks ($50,000 Prize + Community Matching)
-
-### Devpost
-
-
-## Product & Protocol Partners:
-
-### Sushi ($100,000 Prize)
-
-- Challenge 1:
-
-- Challenge 2:
-
-- Challenge 3:
-
-- Challenge 4:
-
-### Terra
-
-- Challenge 1:
-
-- Challenge 2:
-
-### Chainlink
-
-- Challenge 1:
-
-- Challenge 2:
